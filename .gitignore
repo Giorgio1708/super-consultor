@@ -1,0 +1,30 @@
+# Secrets — nunca commitear
+.env
+
+# Datos generados en runtime
+data/chroma_db/
+data/groups.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs y outputs de prueba
+*.log
+bot_err.txt
+bot_out.txt
+test_raw_err.txt
+test_raw_out.txt

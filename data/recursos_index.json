@@ -1,0 +1,263 @@
+{
+  "version": "2026-06-06",
+  "descripcion": "Índice unificado de recursos para el Super Consultor. Combina manuales del Notion de Configuraciones con transcripciones de YouTube de Dropi.",
+  "fuentes": {
+    "notion": "https://manualesconfiguraciones.notion.site/Manuales-Configuraciones-263c0fbc9dbd803da3fcccdaa7159ce0",
+    "youtube_proveedores": "https://www.youtube.com/playlist?list=PLIy3CeDkfCxE4p-Mu9l3sdkNweK2dHG2J",
+    "youtube_novedades": "https://www.youtube.com/playlist?list=PLIy3CeDkfCxElC1YRKe-HvopilUMCy3ww"
+  },
+  "categorias": {
+    "shopify": {
+      "label": "Shopify / Tienda",
+      "descripcion": "Configuración, temas, formularios, dominio, productos y operación de la tienda Shopify.",
+      "manuales_notion": [
+        { "titulo": "Extensiones que Debes Instalar", "url": "https://manualesconfiguraciones.notion.site/Extensiones-que-Debes-Instalar-263c0fbc9dbd813083f3c08661cfbd8f?pvs=25", "tags": ["extensiones", "apps", "shopify", "instalacion"] },
+        { "titulo": "Compra Tu Dominio", "url": "https://manualesconfiguraciones.notion.site/Compra-Tu-Dominio-263c0fbc9dbd814dac27ed9db9f7dc16?pvs=25", "tags": ["dominio", "url", "dns", "shopify"] },
+        { "titulo": "Configurar tu correo con dominio propio totalmente GRATIS", "url": "https://manualesconfiguraciones.notion.site/Configurar-tu-correo-con-dominio-propio-totalmente-GRATIS-263c0fbc9dbd8131a28be90146647747?pvs=25", "tags": ["correo", "email", "dominio", "gratis", "google workspace"] },
+        { "titulo": "Borrar Plantillas de Producto en Shopify", "url": "https://manualesconfiguraciones.notion.site/Borrar-Plantillas-de-Producto-en-Shopify-263c0fbc9dbd81fcbbcbcaf3670ecd03?pvs=25", "tags": ["plantillas", "producto", "borrar", "eliminar", "shopify"] },
+        { "titulo": "Cómo Personalizar la Página de Gracias en Shopify con Releasit", "url": "https://manualesconfiguraciones.notion.site/C-mo-Personalizar-la-P-gina-de-Gracias-en-Shopify-con-Releasit-263c0fbc9dbd81af947ee74609f2f9cb?pvs=25", "tags": ["pagina de gracias", "thank you page", "releasit", "shopify", "personalizar"] },
+        { "titulo": "Como corregir la sección de 'Me gusta' en el Tema Master Escala", "url": "https://manualesconfiguraciones.notion.site/Como-corregir-la-secci-n-de-Me-gusta-en-el-Tema-Master-Escala-263c0fbc9dbd8136bee6ccea99162d85?pvs=25", "tags": ["me gusta", "tema", "master escala", "shopify", "corregir"] },
+        { "titulo": "Como cambiar la Geolocalización de mi tienda de Shopify", "url": "https://manualesconfiguraciones.notion.site/Como-cambiar-la-Geolocalizaci-n-de-mi-tienda-de-Shopify-263c0fbc9dbd81128528dbd4d1c4d631?pvs=25", "tags": ["geolocalizacion", "pais", "moneda", "shopify", "configuracion"] },
+        { "titulo": "Como solucionar el botón de Releasit cuando no sale el formulario o sale agotado", "url": "https://manualesconfiguraciones.notion.site/Como-solucionar-el-bot-n-de-Releasit-cuando-no-sale-el-formulario-o-sale-agotado-263c0fbc9dbd8158b78af16c80161d07?pvs=25", "tags": ["releasit", "boton", "formulario", "agotado", "error", "solucionar"] },
+        { "titulo": "Cómo agregar una imagen a tu formulario RELEASIT", "url": "https://manualesconfiguraciones.notion.site/C-mo-agregar-una-imagen-a-tu-formulario-RELEASIT-263c0fbc9dbd81ba81b3d4ca668ebfc5?pvs=25", "tags": ["releasit", "imagen", "formulario", "shopify"] },
+        { "titulo": "PASOS PARA SOLUCIONAR EL PROBLEMA DE PRODUCTOS QUE NO APARECEN EN SHOPIFY", "url": "https://manualesconfiguraciones.notion.site/PASOS-PARA-SOLUCIONAR-EL-PROBLEMA-DE-PRODUCTOS-QUE-NO-APARECEN-EN-SHOPIFY-263c0fbc9dbd8104a14bd5993522467e?pvs=25", "tags": ["productos", "no aparecen", "shopify", "solucionar", "error"] },
+        { "titulo": "NUEVO TEMA DE MASTER ESCALA", "url": "https://manualesconfiguraciones.notion.site/NUEVO-TEMA-DE-MASTER-ESCALA-263c0fbc9dbd80d0832dd4f9d577ac3c?pvs=25", "tags": ["tema", "master escala", "nuevo", "shopify", "landing"] },
+        { "titulo": "COMO AGREGAR SECCION DE TESTIMONIOS EN EL TEMA MASTER ESCALA", "url": "https://manualesconfiguraciones.notion.site/COMO-AGREGAR-SECCION-DE-TESTIMONIOS-EN-EL-TEMA-MASTER-ESCALA-265c0fbc9dbd8090afbcef78a8650b63?pvs=25", "tags": ["testimonios", "seccion", "tema", "master escala", "shopify"] },
+        { "titulo": "RESEÑAS JUDGE.ME", "url": "https://manualesconfiguraciones.notion.site/RESE-AS-JUDGE-ME-2a3c0fbc9dbd80139c5becf4551cb94b?pvs=25", "tags": ["resenas", "judge.me", "reviews", "shopify", "social proof"] },
+        { "titulo": "Guía para cambiar el Código de la sección de porcentajes (Tema anterior Master Escala)", "url": "https://manualesconfiguraciones.notion.site/Gu-a-para-cambiar-el-C-digo-de-la-secci-n-de-porcentajes-Tema-anterior-Master-Escala-27fc0fbc9dbd80dfab7ff96173ea2b55?pvs=25", "tags": ["codigo", "porcentajes", "tema anterior", "master escala", "shopify"] },
+        { "titulo": "Cuando no migran los pedidos de Shopify a Dropi (Dic/2025)", "url": "https://manualesconfiguraciones.notion.site/Cuando-no-migran-los-pedidos-de-Shopify-a-Dropi-Dic-2025-27fc0fbc9dbd8074a1b7ce371e145bb1?pvs=25", "tags": ["pedidos", "migrar", "shopify", "dropi", "error", "sincronizacion"] },
+        { "titulo": "Solucionar el botón/formulario de Releasit (actualizado Oct/2025)", "url": "https://manualesconfiguraciones.notion.site/Solucionar-el-bot-n-formulario-de-Releasit-actualizado-Oct-2025-281c0fbc9dbd80c383afe93942fbd7b0?pvs=25", "tags": ["releasit", "boton", "formulario", "error", "solucionar", "oct 2025"] },
+        { "titulo": "Cómo usar configuraciones para evitar pedidos falsos", "url": "https://manualesconfiguraciones.notion.site/C-mo-usar-configuraciones-para-evitar-pedidos-falsos-289c0fbc9dbd807d953fecf7efca9b32?pvs=25", "tags": ["pedidos falsos", "fraude", "configuracion", "shopify", "dropi"] },
+        { "titulo": "Optimización de creativos para tu Landing page en Shopify", "url": "https://manualesconfiguraciones.notion.site/Optimizaci-n-de-creativos-para-tu-Landing-page-en-Shopify-263c0fbc9dbd811bb2fad18b42459247?pvs=25", "tags": ["creativos", "landing page", "optimizacion", "shopify", "conversion"] },
+        { "titulo": "OCULTAR EL ÍCONO DEL CARRITO EN UN TEMA BASADO EN DAWN", "url": "https://manualesconfiguraciones.notion.site/OCULTAR-EL-CONO-DEL-CARRITO-EN-UN-TEMA-BASADO-EN-DAWN-28fc0fbc9dbd80f8b8fbdf61787d04c9?pvs=25", "tags": ["carrito", "ocultar", "dawn", "tema", "shopify", "cod"] },
+        { "titulo": "Manual para Activar los Parámetros UTM en Releasit", "url": "https://manualesconfiguraciones.notion.site/Manual-para-Activar-los-Par-metros-UTM-en-Releasit-28fc0fbc9dbd80c58a95f2233ce6cd41?pvs=25", "tags": ["utm", "releasit", "tracking", "parametros", "shopify"] },
+        { "titulo": "Cómo realizar un seguimiento UTM en Releasit (Meta/TikTok)", "url": "https://manualesconfiguraciones.notion.site/C-mo-realizar-un-seguimiento-del-rendimiento-de-una-campa-a-en-Meta-o-TikTok-mediante-par-metros-UTM-31bc0fbc9dbd80e18c6df7dce4ab1f26?pvs=25", "tags": ["utm", "releasit", "meta", "tiktok", "tracking", "campana"] },
+        { "titulo": "Como migrar mis plantillas de mi tienda anterior a otra tienda nueva", "url": "https://manualesconfiguraciones.notion.site/Como-migrar-mis-plantillas-de-mi-tienda-anterior-a-otra-tienda-nueva-2a1c0fbc9dbd805a998cd815f8e1401a?pvs=25", "tags": ["migrar", "plantillas", "tienda nueva", "shopify"] },
+        { "titulo": "Cómo cambiar el formato de moneda", "url": "https://manualesconfiguraciones.notion.site/C-mo-cambiar-el-formato-de-moneda-2a3c0fbc9dbd80a7aa7ee6b557693ac7?pvs=25", "tags": ["moneda", "formato", "shopify", "configuracion"] },
+        { "titulo": "COLOCA EL CODIGO ANTIBANEOS", "url": "https://manualesconfiguraciones.notion.site/COLOCA-EL-CODIGO-ANTIBANEOS-2bec0fbc9dbd80b1bf74e62dfeaafeea?pvs=25", "tags": ["antibaneo", "codigo", "shopify", "meta", "tiktok", "baneo"] },
+        { "titulo": "Como traer todo lo que tenia en mi otra tienda a la tienda nueva de Shopify", "url": "https://manualesconfiguraciones.notion.site/Como-traer-todo-lo-que-tenia-en-mi-otra-tienda-a-la-tienda-nueva-de-Shopify-2ccc0fbc9dbd80839f55eb24d4055fb1?pvs=25", "tags": ["migrar", "tienda nueva", "shopify", "transferir"] },
+        { "titulo": "Nuevo Formulario de Pago EasySell", "url": "https://manualesconfiguraciones.notion.site/Nuevo-Formulario-de-Pago-EasySell-2d3c0fbc9dbd8029bedfe329c538b5e9?pvs=25", "tags": ["easysell", "formulario", "pago", "shopify", "cod"] },
+        { "titulo": "COMO AGREGAR METODOS DE PAGO", "url": "https://manualesconfiguraciones.notion.site/COMO-AGREGAR-METODOS-DE-PAGO-263c0fbc9dbd813c98daee41f7688060?pvs=25", "tags": ["metodos de pago", "pagos", "shopify", "configuracion"] },
+        { "titulo": "Cómo añadir las Plantillas de Producto si no te salen en el Tema Master Escala 2026 (Mar/2026)", "url": "https://manualesconfiguraciones.notion.site/C-mo-a-adir-las-Plantillas-de-Producto-si-no-te-salen-en-el-Tema-Master-Escala-2026-Mar-2026-323c0fbc9dbd80d78d90cf0f1f9bd63a?pvs=25", "tags": ["plantillas", "producto", "tema master escala 2026", "shopify", "mar 2026"] },
+        { "titulo": "Misión 2 - Configuración Operativa", "url": "https://manualesconfiguraciones.notion.site/Misi-n-2-Configuraci-n-Operativa-36bc0fbc9dbd80878fbae3a80530c311?pvs=25", "tags": ["mision 2", "configuracion operativa", "shopify", "dropi", "setup"] },
+        { "titulo": "Formularios de Releasit", "url": "https://manualesconfiguraciones.notion.site/Formularios-de-Releasit-263c0fbc9dbd81feb359ffd8ca82c69a?pvs=25", "tags": ["releasit", "formularios", "shopify", "cod", "checkout"] }
+      ],
+      "transcripciones": [
+        { "titulo": "01. PANEL INICIO - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/02_01. PANEL INICIO - PROVEEDORES I DROPI.txt", "tags": ["panel inicio", "dropi", "proveedor", "configuracion"] },
+        { "titulo": "02. CARGAR PRODUCTOS - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/03_02. CARGAR PRODUCTOS - PROVEEDORES I DROPI.txt", "tags": ["cargar productos", "catalogo", "dropi", "proveedor"] },
+        { "titulo": "06. PANEL CONFIGURACIONES - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/07_06. PANEL CONFIGURACIONES - PROVEEDORES I DROPI.txt", "tags": ["configuraciones", "dropi", "proveedor", "panel"] },
+        { "titulo": "Carga Masiva de Productos: Sube catálogos complejos en segundos", "archivo": "transcriptions/dropi-youtube-2/31_2026-01-22_Carga Masiva de Productos_ Sube catálogos complejos en segundos.txt", "fecha": "2026-01-22", "tags": ["carga masiva", "productos", "catalogo", "dropi"] },
+        { "titulo": "Nueva carga masiva en Dropi sube productos más rápido y sin errores", "archivo": "transcriptions/dropi-youtube-2/37_2026-03-06_Nueva carga masiva en Dropi sube productos más rápido y sin errores.txt", "fecha": "2026-03-06", "tags": ["carga masiva", "productos", "dropi", "errores"] },
+        { "titulo": "Cuando no migran los pedidos de Shopify a Dropi", "archivo": "transcriptions/dropi-youtube-2/03_2025-07-02_Cómo editar pedidos en Dropi _ Nueva actualización para gestionar órdenes.txt", "fecha": "2025-07-02", "tags": ["pedidos", "shopify", "dropi", "ordenes"] }
+      ]
+    },
+    "facebook_meta": {
+      "label": "Facebook / Meta Ads",
+      "descripcion": "Business Manager, píxel, cuentas publicitarias, campañas, contingencia y optimización en Meta.",
+      "manuales_notion": [
+        { "titulo": "Crea Tu Business Manager de Facebook Paso a paso", "url": "https://manualesconfiguraciones.notion.site/Crea-Tu-Business-Manager-de-Facebook-Paso-a-paso-263c0fbc9dbd8167835cc1d6ae36181e?pvs=25", "tags": ["business manager", "facebook", "crear", "bm", "configuracion"] },
+        { "titulo": "Verificación del Business Manager de Facebook", "url": "https://manualesconfiguraciones.notion.site/Verificaci-n-del-Business-Manager-de-Facebook-263c0fbc9dbd812f9e97fc716fadcf5d?pvs=25", "tags": ["business manager", "facebook", "verificacion", "bm"] },
+        { "titulo": "Cómo hacer la Verificación del BM Facebook Comunidad 10k (Sept/2025)", "url": "https://manualesconfiguraciones.notion.site/C-mo-hacer-la-Verificaci-n-del-Business-Manager-de-Facebook-Comunidad-10k-Actualizado-Sept-2025-294c0fbc9dbd8024ba9ddb8088d9b573?pvs=25", "tags": ["business manager", "facebook", "verificacion", "10k", "sept 2025"] },
+        { "titulo": "Cómo habilitar la API de conversiones de Facebook", "url": "https://manualesconfiguraciones.notion.site/C-mo-habilitar-la-API-de-conversiones-de-Facebook-263c0fbc9dbd8156a4a1dbb172fa1a5b?pvs=25", "tags": ["api de conversiones", "facebook", "pixel", "shopify", "capi"] },
+        { "titulo": "PIXEL: Nueva interfaz de Shopify", "url": "https://manualesconfiguraciones.notion.site/PIXEL-Nueva-interfaz-de-Shopify-263c0fbc9dbd8137a94fcee2e8e39ea9?pvs=25", "tags": ["pixel", "meta", "shopify", "interfaz", "nueva"] },
+        { "titulo": "Conecta tu PIXEL a tu cuenta publicitaria", "url": "https://manualesconfiguraciones.notion.site/Conecta-tu-PIXEL-a-tu-cuenta-publicitaria-2f6c0fbc9dbd807495d3edc783a00e30?pvs=25", "tags": ["pixel", "meta", "cuenta publicitaria", "conectar"] },
+        { "titulo": "Como corregir algunos ERRORES del pixel de Meta", "url": "https://manualesconfiguraciones.notion.site/Como-corregir-algunos-ERRORES-del-pixel-de-Meta-263c0fbc9dbd811681f8d67706b6db4f?pvs=25", "tags": ["pixel", "meta", "errores", "solucionar"] },
+        { "titulo": "COMO VERIFICAR TU TC EN LA CUENTA PUBLICITARIA DE FB", "url": "https://manualesconfiguraciones.notion.site/COMO-VERIFICAR-TU-TC-EN-LA-CUENTA-PUBLICITARIA-DE-FB-265c0fbc9dbd80018fa1cfa29a89a41f?pvs=25", "tags": ["tarjeta de credito", "tc", "verificar", "cuenta publicitaria", "facebook"] },
+        { "titulo": "Calentamiento del Perfil de Facebook", "url": "https://manualesconfiguraciones.notion.site/Calentamiento-del-Perfil-de-Facebook-263c0fbc9dbd8127b253d803448ae453?pvs=25", "tags": ["calentamiento", "perfil", "facebook", "nuevo"] },
+        { "titulo": "Cómo calentar tu perfil de Facebook (guía paso a paso)", "url": "https://manualesconfiguraciones.notion.site/C-mo-calentar-tu-perfil-de-Facebook-gu-a-paso-a-paso-2a5c0fbc9dbd8091b730eb04b4a55641?pvs=25", "tags": ["calentamiento", "perfil", "facebook", "paso a paso"] },
+        { "titulo": "Conceptos Clave en Facebook", "url": "https://manualesconfiguraciones.notion.site/Conceptos-Clave-en-Facebook-263c0fbc9dbd81ef825ce1bb7e4a8a7d?pvs=25", "tags": ["conceptos", "facebook", "meta", "glosario", "bm"] },
+        { "titulo": "Organización de Métricas de Master Escala", "url": "https://manualesconfiguraciones.notion.site/Organizaci-n-de-M-tricas-de-Master-Escala-263c0fbc9dbd81c5b78def949d69f5fb?pvs=25", "tags": ["metricas", "facebook", "meta", "organizacion", "master escala"] },
+        { "titulo": "Cómo Construir Estructura de Contingencia Actualizado", "url": "https://manualesconfiguraciones.notion.site/C-mo-Construir-Estructura-de-Contingencia-Actualizado-263c0fbc9dbd811793a5fc5d4dfeeff0?pvs=25", "tags": ["contingencia", "estructura", "facebook", "meta", "baneo"] },
+        { "titulo": "Guía para crear tu Estructura de Contingencia de Meta", "url": "https://manualesconfiguraciones.notion.site/Gu-a-para-crear-tu-Estructura-de-Contingencia-de-Meta-2d8c0fbc9dbd80f8913dd5a97f9e94e0?pvs=25", "tags": ["contingencia", "estructura", "meta", "facebook", "baneo"] },
+        { "titulo": "Públicos Personalizados en Meta", "url": "https://manualesconfiguraciones.notion.site/P-blicos-Personalizados-en-Meta-270c0fbc9dbd809db4a1e5a29939acd7?pvs=25", "tags": ["publicos personalizados", "audiencias", "meta", "facebook", "retargeting"] },
+        { "titulo": "Qué hacer si tu Cuenta Publicitaria de Meta NO esta gastando o no arranca (Oct/2025)", "url": "https://manualesconfiguraciones.notion.site/Qu-hacer-si-tu-Cuenta-Publicitaria-de-Meta-NO-esta-gastando-o-no-arranca-Actualizado-Oct-2025-27fc0fbc9dbd80bd9a80c63b271f0a25?pvs=25", "tags": ["cuenta publicitaria", "meta", "no gasta", "arranca", "error"] },
+        { "titulo": "Solución en tu campaña Revisa 1 error", "url": "https://manualesconfiguraciones.notion.site/Soluci-n-en-tu-campa-a-Revisa-1-error-273c0fbc9dbd804cae88df9cee96233e?pvs=25", "tags": ["campana", "error", "meta", "facebook", "solucionar"] },
+        { "titulo": "Cuando apagar o dejar correr una campaña", "url": "https://manualesconfiguraciones.notion.site/Cuando-apagar-o-dejar-correr-una-campa-a-2c8c0fbc9dbd8089a997c97d511dd53d?pvs=25", "tags": ["campana", "apagar", "optimizacion", "meta", "facebook"] },
+        { "titulo": "Cómo configurar exclusiones en tus campañas de Meta", "url": "https://manualesconfiguraciones.notion.site/C-mo-configurar-exclusiones-en-tus-campa-as-de-Meta-2d2c0fbc9dbd80c2b920f1c1658a9ebc?pvs=25", "tags": ["exclusiones", "campana", "meta", "facebook", "audiencias"] },
+        { "titulo": "Como hacer comentarios en tus Anuncios", "url": "https://manualesconfiguraciones.notion.site/Como-hacer-comentarios-en-tus-Anuncios-263c0fbc9dbd8196a049c9eb51474c76?pvs=25", "tags": ["comentarios", "anuncios", "facebook", "meta", "social proof"] },
+        { "titulo": "Cómo configurar los comentarios en una Fan Page (Sept/2025)", "url": "https://manualesconfiguraciones.notion.site/C-mo-configurar-los-comentarios-en-una-Fan-Page-Actualizado-Sept-2025-263c0fbc9dbd810e934dede372cd9541?pvs=25", "tags": ["comentarios", "fan page", "facebook", "configurar"] },
+        { "titulo": "Crear y Eliminar WABAs en Business Manager (WhatsApp API)", "url": "https://manualesconfiguraciones.notion.site/Crear-y-Eliminar-WABAs-en-Business-Manager-Para-los-que-usan-Whatsapp-API-318c0fbc9dbd80529d6fcdf07acdbb52?pvs=25", "tags": ["waba", "whatsapp", "business manager", "api", "facebook"] },
+        { "titulo": "Compra de perfiles", "url": "https://manualesconfiguraciones.notion.site/Compra-de-perfiles-263c0fbc9dbd81718ce7f0255391731d?pvs=25", "tags": ["perfiles", "compra", "facebook", "contingencia"] },
+        { "titulo": "Eliminar una Cuenta de Instagram en tu Portafolio Comercial o BM", "url": "https://manualesconfiguraciones.notion.site/Eliminar-una-Cuenta-de-Instagram-en-tu-Portafolio-Comercial-o-BM-263c0fbc9dbd81b79e79e41f65f751fd?pvs=25", "tags": ["instagram", "eliminar", "portafolio comercial", "bm", "facebook"] },
+        { "titulo": "Eliminar una Fan page de mi perfil o perfil de Facebook", "url": "https://manualesconfiguraciones.notion.site/Eliminar-una-Fan-page-de-mi-perfil-o-perfil-de-Facebook-263c0fbc9dbd8144a393c84f2d22315b?pvs=25", "tags": ["fan page", "eliminar", "facebook"] },
+        { "titulo": "Como Eliminar el mensaje 'Verificación Necesaria' (Oct/2025)", "url": "https://manualesconfiguraciones.notion.site/Como-Eliminar-el-mensaje-Verificaci-n-Necesaria-Oct-2025-263c0fbc9dbd817583d3c496f9f05712?pvs=25", "tags": ["verificacion necesaria", "error", "facebook", "eliminar", "oct 2025"] },
+        { "titulo": "Configuración para no cobro de IVA", "url": "https://manualesconfiguraciones.notion.site/Configuraci-n-para-no-cobro-de-IVA-263c0fbc9dbd81269208f3ac571a1318?pvs=25", "tags": ["iva", "impuestos", "configuracion", "facebook", "meta"] },
+        { "titulo": "Principios Generales para LANZAR TUS CAMPAÑAS (Aplican a TODAS las plataformas)", "url": "https://manualesconfiguraciones.notion.site/Principios-Generales-para-LANZAR-TUS-CAMPA-AS-Aplican-a-TODAS-las-plataformas-303c0fbc9dbd80d6aa1adb9b1ecaad77?pvs=25", "tags": ["lanzar campanas", "principios", "meta", "tiktok", "estrategia"] }
+      ],
+      "transcripciones": [
+        { "titulo": "BLINDA TU CUENTA CON 2FA - Dropi (2025-12-03)", "archivo": "transcriptions/dropi-youtube-2/27_2025-12-03_BLINDA TU CUENTA CON 2FA_ Tutorial Completo para Activar la Nueva Seguridad de D.txt", "fecha": "2025-12-03", "tags": ["2fa", "seguridad", "dropi", "cuenta"] },
+        { "titulo": "ROAX x Dropi - Meta Ads y Logística", "archivo": "transcriptions/dropi-youtube-2/28_2025-12-03_ROAX x Dropi_ ¡El Copiloto de Rentabilidad que Une Meta Ads y Logística en tu Ec.txt", "fecha": "2025-12-03", "tags": ["roax", "meta ads", "logistica", "dropi", "rentabilidad"] },
+        { "titulo": "Cómo unificar tus datos de Meta y Dropi con Roax", "archivo": "transcriptions/dropi-youtube-2/29_2025-12-18_Cómo unificar tus datos de Meta y Dropi con Roax.txt", "fecha": "2025-12-18", "tags": ["roax", "meta", "dropi", "datos", "unificar"] },
+        { "titulo": "Domina tus Métricas - Informe de Testeo en ROAX", "archivo": "transcriptions/dropi-youtube-2/42_2026-04-08_Domina tus Métricas_ Cómo usar el Informe de Testeo en ROAX para escalar tu Ecom.txt", "fecha": "2026-04-08", "tags": ["roax", "metricas", "informe testeo", "escalar", "ecommerce"] }
+      ]
+    },
+    "tiktok": {
+      "label": "TikTok Ads",
+      "descripcion": "Creación y configuración de cuentas TikTok Ads, píxel, campañas, métricas y errores comunes.",
+      "manuales_notion": [
+        { "titulo": "CONFIGURA TU CUENTA DE TIKTOK POR 1ra VEZ (Dic/2025)", "url": "https://manualesconfiguraciones.notion.site/CONFIGURA-TU-CUENTA-DE-TIKTOK-POR-1ra-VEZ-Dic-2025-2cbc0fbc9dbd8094953addd3386afd03?pvs=25", "tags": ["tiktok", "cuenta", "configurar", "primera vez", "dic 2025"] },
+        { "titulo": "CONFIGURA TU CUENTA DE TIKTOK POR 1ra VEZ (Estudiantes Internacionales) (Dic/2025)", "url": "https://manualesconfiguraciones.notion.site/CONFIGURA-TU-CUENTA-DE-TIKTOK-POR-1ra-VEZ-Estudiantes-Internacionales-Dic-2025-2cbc0fbc9dbd80e5ac29eed590cf6c09?pvs=25", "tags": ["tiktok", "cuenta", "configurar", "internacional", "exterior", "dic 2025"] },
+        { "titulo": "Crea tu Ads Manager de Tiktok (Actualizado Dic/2025)", "url": "https://manualesconfiguraciones.notion.site/Crea-tu-Ads-Manager-de-Tiktok-Actualizado-Dic-2025-29bc0fbc9dbd80f38463c6d03aa4b4a9?pvs=25", "tags": ["ads manager", "tiktok", "crear", "dic 2025"] },
+        { "titulo": "Para Crear Ads Manager de Tiktok SIN usar Documento Cámara de Comercio", "url": "https://manualesconfiguraciones.notion.site/Para-Crear-Ads-Manager-de-Tiktok-SIN-usar-Documento-C-mara-de-Comercio-263c0fbc9dbd81b4a6d1fae0662f9e3b?pvs=25", "tags": ["ads manager", "tiktok", "camara de comercio", "sin documento"] },
+        { "titulo": "Para Crear Ads Manager de Tiktok SIN usar Documento Cámara de Comercio (Exterior)", "url": "https://manualesconfiguraciones.notion.site/Para-Crear-Ads-Manager-de-Tiktok-SIN-usar-Documento-C-mara-de-Comercio-Estudiantes-del-Exterior-263c0fbc9dbd81159ff1edebebd83c86?pvs=25", "tags": ["ads manager", "tiktok", "exterior", "sin documento", "camara de comercio"] },
+        { "titulo": "Verificación como Empresa en tu Ads Manager de Tiktok", "url": "https://manualesconfiguraciones.notion.site/Verificaci-n-como-Empresa-en-tu-Ads-Manager-de-Tiktok-263c0fbc9dbd81739923f1ee1587ac95?pvs=25", "tags": ["verificacion", "empresa", "ads manager", "tiktok"] },
+        { "titulo": "Cumple los requerimientos para crear una cuenta de Ads Manager de Negocios", "url": "https://manualesconfiguraciones.notion.site/Cumple-los-requerimientos-para-crear-una-cuenta-de-Ads-Manager-de-Negocios-2bdc0fbc9dbd80cbbd79d0d875563c89?pvs=25", "tags": ["requerimientos", "ads manager", "tiktok", "negocios"] },
+        { "titulo": "Consigue tu Número de registro comercial dependiendo del país (Feb/2026)", "url": "https://manualesconfiguraciones.notion.site/Consigue-tu-N-mero-de-registro-comercial-dependiendo-del-pa-s-Feb-2026-2bdc0fbc9dbd80868a1fe66542ba91f4?pvs=25", "tags": ["registro comercial", "numero", "pais", "tiktok", "feb 2026"] },
+        { "titulo": "Creación de correo electrónico para cuentas de Tiktok", "url": "https://manualesconfiguraciones.notion.site/Creaci-n-de-correo-electr-nico-para-cuentas-de-Tiktok-2bdc0fbc9dbd80ada3b3cbd4f9fb8a2c?pvs=25", "tags": ["correo", "email", "tiktok", "cuenta"] },
+        { "titulo": "Crea tu cuenta de Tiktok si estás en Colombia", "url": "https://manualesconfiguraciones.notion.site/Crea-tu-cuenta-de-Tiktok-si-est-s-en-Colombia-2bdc0fbc9dbd809ea605eb1039a14398?pvs=25", "tags": ["tiktok", "colombia", "cuenta", "crear"] },
+        { "titulo": "Crea tu cuenta de Tiktok en Colombia si estás en el extranjero", "url": "https://manualesconfiguraciones.notion.site/Crea-tu-cuenta-de-Tiktok-en-Colombia-si-est-s-en-el-extranjero-para-vender-en-LATAM-2bdc0fbc9dbd80efaedfc6def533bee0?pvs=25", "tags": ["tiktok", "colombia", "extranjero", "latam", "cuenta"] },
+        { "titulo": "ORGANIZA TUS METRICAS EN TIKTOK (Actualizado Feb/26)", "url": "https://manualesconfiguraciones.notion.site/ORGANIZA-TUS-METRICAS-EN-TIKTOK-Actualizado-Feb-26-313c0fbc9dbd80acbc33e349c11b0312?pvs=25", "tags": ["metricas", "tiktok", "organizar", "feb 2026"] },
+        { "titulo": "Crea tu Pixel de manera Manual e instálalo en tu tienda de Shopify", "url": "https://manualesconfiguraciones.notion.site/Crea-tu-Pixel-de-manera-Manual-e-inst-lalo-en-tu-tienda-de-Shopify-26bc0fbc9dbd803b96e2c222984644e6?pvs=25", "tags": ["pixel", "tiktok", "shopify", "manual", "instalar"] },
+        { "titulo": "¿Como valido que este bien mi pixel de TikTok?", "url": "https://manualesconfiguraciones.notion.site/Como-valido-que-este-bien-mi-pixel-de-TikTok-319c0fbc9dbd8011a5fddf28ea29077e?pvs=25", "tags": ["pixel", "tiktok", "validar", "verificar"] },
+        { "titulo": "Tiktok Estados de tus Campañas", "url": "https://manualesconfiguraciones.notion.site/Tiktok-Estados-de-tus-Campa-as-263c0fbc9dbd81d7af54eb9ed96a7034?pvs=25", "tags": ["estados", "campana", "tiktok"] },
+        { "titulo": "Tiktok Cómo Configurar Comentarios", "url": "https://manualesconfiguraciones.notion.site/Tiktok-C-mo-Configurar-Comentarios-263c0fbc9dbd81599b1de84ba0c0a5d0?pvs=25", "tags": ["comentarios", "tiktok", "configurar"] },
+        { "titulo": "Qué hacer cuando la Campaña de Tiktok no me gasta", "url": "https://manualesconfiguraciones.notion.site/Qu-hacer-cuando-la-Campa-a-de-Tiktok-no-me-gasta-27dc0fbc9dbd802aa23bf6338cb3d130?pvs=25", "tags": ["campana", "tiktok", "no gasta", "error"] },
+        { "titulo": "Cómo crear una Campaña de Calentamiento para Tiktok (Sept/2025)", "url": "https://manualesconfiguraciones.notion.site/C-mo-crear-una-Campa-a-de-Calentamiento-para-Tiktok-Actualizado-Sept-2025-27dc0fbc9dbd809292d5c7519b5f3011?pvs=25", "tags": ["calentamiento", "campana", "tiktok", "sept 2025"] },
+        { "titulo": "Crea una Campaña Smart+ en TikTok Ads (Actualizado Abr/2026)", "url": "https://manualesconfiguraciones.notion.site/Crea-una-Campa-a-Smart-en-TikTok-Ads-Actualizado-Abr-2026-28fc0fbc9dbd80399277ffc55dd1dc48?pvs=25", "tags": ["smart+", "campana", "tiktok", "abr 2026"] },
+        { "titulo": "Mini manual: Desvincular cuenta personal de TikTok y vincular cuenta de la tienda", "url": "https://manualesconfiguraciones.notion.site/Mini-manual-Desvincular-cuenta-personal-de-TikTok-y-vincular-cuenta-de-la-tienda-28ec0fbc9dbd801a8f66d849676041c8?pvs=25", "tags": ["tiktok", "desvincular", "cuenta personal", "tienda"] },
+        { "titulo": "Mini manual: Vincular cuenta de Tiktok de la tienda al Ads Manager", "url": "https://manualesconfiguraciones.notion.site/Mini-manual-Vincular-cuenta-de-Tiktok-de-la-tienda-al-Ads-Manager-de-Tiktok-28ec0fbc9dbd8046b349d768f2a46147?pvs=25", "tags": ["tiktok", "vincular", "ads manager", "tienda"] },
+        { "titulo": "Cómo usar la IA para evitar baneos en Tiktok/Meta", "url": "https://manualesconfiguraciones.notion.site/C-mo-usar-la-IA-para-evitar-baneos-en-Tiktok-Meta-296c0fbc9dbd8020bb50e2d8469f2a16?pvs=25", "tags": ["ia", "baneo", "tiktok", "meta", "evitar"] },
+        { "titulo": "Cómo configurar la recarga automática de saldo en Tiktok Ads (Feb/2026)", "url": "https://manualesconfiguraciones.notion.site/C-mo-configurar-la-recarga-autom-tica-de-saldo-en-Tiktok-Ads-Feb-2026-2d2c0fbc9dbd80f685c8f5fe8435a781?pvs=25", "tags": ["recarga automatica", "saldo", "tiktok", "ads", "feb 2026"] },
+        { "titulo": "Cómo cerrar tu cuenta publicitaria en TikTok Ads Manager", "url": "https://manualesconfiguraciones.notion.site/C-mo-cerrar-tu-cuenta-publicitaria-en-TikTok-Ads-Manager-263c0fbc9dbd811f95fefcbb001ffb47?pvs=25", "tags": ["cerrar", "cuenta publicitaria", "tiktok", "ads manager"] },
+        { "titulo": "Cómo crear un Ticket para solicitar la verificación en Tiktok", "url": "https://manualesconfiguraciones.notion.site/C-mo-crear-un-Ticket-para-solicitar-la-verificaci-n-en-Tiktok-263c0fbc9dbd815dadaaef5637585987?pvs=25", "tags": ["ticket", "verificacion", "tiktok", "soporte"] },
+        { "titulo": "¿Que hacer cuando se nos vence el Proxy adquirido para AdsPower?", "url": "https://manualesconfiguraciones.notion.site/Que-hacer-cuando-se-nos-vence-el-Proxy-adquirido-para-AdsPower-30cc0fbc9dbd80fba6a8f225979a003b?pvs=25", "tags": ["proxy", "adspower", "tiktok", "vencido"] },
+        { "titulo": "¿Que hacer cuando no nos aparece nuestra cuenta publicitaria de TikTok?", "url": "https://manualesconfiguraciones.notion.site/Que-hacer-cuando-no-nos-aparece-nuestra-cuenta-publicitaria-de-TikTok-319c0fbc9dbd80f0b933fd1327cd06b2?pvs=25", "tags": ["cuenta publicitaria", "tiktok", "no aparece", "error"] },
+        { "titulo": "Errores al Configurar tu Cuenta de Tiktok (Mar/2026)", "url": "https://manualesconfiguraciones.notion.site/Errores-al-Configurar-tu-Cuenta-de-Tiktok-Mar-2026-323c0fbc9dbd80f1a93bcf13b62c668f?pvs=25", "tags": ["errores", "tiktok", "configurar", "cuenta", "mar 2026"] }
+      ],
+      "transcripciones": []
+    },
+    "dropi_operaciones": {
+      "label": "Dropi — Operaciones y Panel",
+      "descripcion": "Paneles, órdenes, cartera, bodegas, recolecciones, garantías, transportadora y configuración del panel de proveedor.",
+      "manuales_notion": [
+        { "titulo": "Cuando no migran los pedidos de Shopify a Dropi (Dic/2025)", "url": "https://manualesconfiguraciones.notion.site/Cuando-no-migran-los-pedidos-de-Shopify-a-Dropi-Dic-2025-27fc0fbc9dbd8074a1b7ce371e145bb1?pvs=25", "tags": ["pedidos", "migrar", "shopify", "dropi", "dic 2025"] }
+      ],
+      "transcripciones": [
+        { "titulo": "01. PANEL INICIO - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/02_01. PANEL INICIO - PROVEEDORES I DROPI.txt", "tags": ["panel inicio", "dropi", "proveedor"] },
+        { "titulo": "02. CARGAR PRODUCTOS - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/03_02. CARGAR PRODUCTOS - PROVEEDORES I DROPI.txt", "tags": ["productos", "cargar", "dropi", "proveedor"] },
+        { "titulo": "03. PANEL ORDENES - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/04_03. PANEL ORDENES - PROVEEDORES I DROPI.txt", "tags": ["ordenes", "pedidos", "dropi", "panel"] },
+        { "titulo": "04. HISTORIAL DE CARTERA - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/05_04. HISTORIAL DE CARTERA - PROVEEDORES I DROPI.txt", "tags": ["cartera", "historial", "pagos", "dropi"] },
+        { "titulo": "05. PANEL BODEGAS - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/06_05. PANEL BODEGAS - PROVEEDORES I DROPI.txt", "tags": ["bodegas", "inventario", "dropi", "panel"] },
+        { "titulo": "06. PANEL CONFIGURACIONES - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/07_06. PANEL CONFIGURACIONES - PROVEEDORES I DROPI.txt", "tags": ["configuraciones", "dropi", "panel", "proveedor"] },
+        { "titulo": "07. PANEL CALENDARIO - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/08_07. PANEL CALENDARIO - PROVEEDORES I DROPI.txt", "tags": ["calendario", "dropi", "panel"] },
+        { "titulo": "08. PANEL REPORTES - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/09_08. PANEL REPORTES - PROVEEDORES I DROPI.txt", "tags": ["reportes", "metricas", "dropi", "panel"] },
+        { "titulo": "09. PANEL TRANSPORTADORA - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/10_09. PANEL TRANSPORTADORA - PROVEEDORES I DROPI.txt", "tags": ["transportadora", "envio", "dropi", "panel"] },
+        { "titulo": "10. PANEL RECOLECCIONES - PROVEEDORES I DROPI", "archivo": "transcriptions/dropi-youtube/11_10. PANEL RECOLECCIONES - PROVEEDORES I DROPI.txt", "tags": ["recolecciones", "pickup", "dropi", "panel"] },
+        { "titulo": "11. MODULO GARANTIAS PROVEEDOR", "archivo": "transcriptions/dropi-youtube/12_11. MODULO GARANTIAS PROVEEDOR.txt", "tags": ["garantias", "devoluciones", "dropi", "proveedor"] },
+        { "titulo": "Sube una orden a Dropi: paso a paso", "archivo": "transcriptions/dropi-youtube-2/30_2026-01-21_Sube una orden a Dropi_ paso a paso.txt", "fecha": "2026-01-21", "tags": ["orden", "subir", "dropi", "manual"] },
+        { "titulo": "Cómo editar pedidos en Dropi", "archivo": "transcriptions/dropi-youtube-2/03_2025-07-02_Cómo editar pedidos en Dropi _ Nueva actualización para gestionar órdenes.txt", "fecha": "2025-07-02", "tags": ["pedidos", "editar", "dropi", "ordenes"] },
+        { "titulo": "Dropi ahora te da control total sobre tus órdenes", "archivo": "transcriptions/dropi-youtube-2/05_2025-07-16_Dropi ahora te da control total sobre tus órdenes.txt", "fecha": "2025-07-16", "tags": ["ordenes", "control", "dropi"] },
+        { "titulo": "Panel de Proveedores Dropi - Indicadores y Escalar Ecommerce", "archivo": "transcriptions/dropi-youtube-2/23_2025-11-27_Panel de Proveedores Dropi _ Tutorial para Ver Indicadores y Escalar tu Ecommerc.txt", "fecha": "2025-11-27", "tags": ["panel proveedores", "indicadores", "dropi", "escalar"] },
+        { "titulo": "Cómo escalar tu operación en Dropi", "archivo": "transcriptions/dropi-youtube-2/25_2025-12-03_Cómo escalar tu operación en Dropi y tomar control de tu negocio.txt", "fecha": "2025-12-03", "tags": ["escalar", "operacion", "dropi", "negocio"] },
+        { "titulo": "Carga Masiva de Productos", "archivo": "transcriptions/dropi-youtube-2/31_2026-01-22_Carga Masiva de Productos_ Sube catálogos complejos en segundos.txt", "fecha": "2026-01-22", "tags": ["carga masiva", "productos", "catalogo", "dropi"] },
+        { "titulo": "Cómo gestionar Garantías en Dropi de principio a fin", "archivo": "transcriptions/dropi-youtube-2/39_2026-03-11_Cómo gestionar Garantías en Dropi de principio a fin.txt", "fecha": "2026-03-11", "tags": ["garantias", "devoluciones", "dropi"] },
+        { "titulo": "ECOM SCANNER - Gestionar Devoluciones y recuperar Inventario", "archivo": "transcriptions/dropi-youtube-2/41_2026-03-31_ECOM SCANNER_ Cómo gestionar Devoluciones y recuperar tu Inventario paso a paso .txt", "fecha": "2026-03-31", "tags": ["ecom scanner", "devoluciones", "inventario", "dropi"] },
+        { "titulo": "Gestión de Devoluciones - Flujo de Recepción y Manifiesto EcomScanner", "archivo": "transcriptions/dropi-youtube-2/46_2026-04-22_Gestión de Devoluciones_ Nuevo Flujo de Recepción y Manifiesto en EcomScanner 🔥.txt", "fecha": "2026-04-22", "tags": ["ecom scanner", "devoluciones", "manifiesto", "recepcion"] },
+        { "titulo": "Huella Digital - Evitar devoluciones y conocer historial del comprador", "archivo": "transcriptions/dropi-youtube-2/45_2026-04-15_Huella Digital_ Cómo evitar devoluciones y conocer el historial de tu comprador .txt", "fecha": "2026-04-15", "tags": ["huella digital", "devoluciones", "historial", "comprador", "dropi"] },
+        { "titulo": "Contacto Directo con Proveedores - CAS para Dropshippers", "archivo": "transcriptions/dropi-youtube-2/43_2026-04-09_Contacto Directo con Proveedores_ Cómo usar el nuevo CAS para Dropshippers en Dr.txt", "fecha": "2026-04-09", "tags": ["cas", "proveedores", "dropshippers", "contacto", "dropi"] },
+        { "titulo": "Gestión Pro para Proveedores - Bandeja de Casos en Dropi", "archivo": "transcriptions/dropi-youtube-2/44_2026-04-10_Gestión Pro para Proveedores_ Cómo usar la nueva Bandeja de Casos en Dropi 📦💬.txt", "fecha": "2026-04-10", "tags": ["bandeja casos", "proveedores", "cas", "dropi"] }
+      ]
+    },
+    "dropi_productos": {
+      "label": "Dropi — Búsqueda y Productos",
+      "descripcion": "Búsqueda por imagen, IA, Caza Productos, carga masiva y funciones de descubrimiento de productos ganadores.",
+      "manuales_notion": [],
+      "transcripciones": [
+        { "titulo": "Así puedes encontrar productos ganadores solo con una imagen en Dropi", "archivo": "transcriptions/dropi-youtube-2/07_2025-07-23_Así puedes encontrar productos ganadores solo con una imagen en Dropi.txt", "fecha": "2025-07-23", "tags": ["productos ganadores", "imagen", "busqueda", "dropi"] },
+        { "titulo": "Nueva función en Dropi App para encontrar productos ganadores", "archivo": "transcriptions/dropi-youtube-2/10_2025-08-09_Nueva función en Dropi App para encontrar productos ganadores.txt", "fecha": "2025-08-09", "tags": ["productos ganadores", "dropi app", "busqueda"] },
+        { "titulo": "4 formas de buscar y encontrar productos en Dropi", "archivo": "transcriptions/dropi-youtube-2/19_2025-09-07_4 formas de buscar y encontrar productos en Dropi.txt", "fecha": "2025-09-07", "tags": ["busqueda", "productos", "dropi", "formas"] },
+        { "titulo": "Nueva Búsqueda Inteligente con IA en Dropi", "archivo": "transcriptions/dropi-youtube-2/18_2025-08-29_Nueva Búsqueda Inteligente con IA en Dropi_ encuentra lo que necesitas como pien.txt", "fecha": "2025-08-29", "tags": ["busqueda inteligente", "ia", "dropi", "productos"] },
+        { "titulo": "Nueva actualización en Dropi: filtros inteligentes de búsqueda", "archivo": "transcriptions/dropi-youtube-2/21_2025-11-02_Nueva actualización en Dropi_ filtros inteligentes de búsqueda.txt", "fecha": "2025-11-02", "tags": ["filtros", "busqueda", "dropi", "actualizacion"] },
+        { "titulo": "Caza Productos - Pide el producto ganador que quieras", "archivo": "transcriptions/dropi-youtube-2/32_2026-02-03_Caza Productos_ ¡Pide el producto ganador que quieras y recíbelo listo para vend.txt", "fecha": "2026-02-03", "tags": ["caza productos", "producto ganador", "dropi"] },
+        { "titulo": "Caza Productos encuentra lo que no aparece en Ecommerce", "archivo": "transcriptions/dropi-youtube-2/33_2026-02-13_Caza Productos encuentra lo que no aparece en Ecommerce.txt", "fecha": "2026-02-13", "tags": ["caza productos", "ecommerce", "dropi", "busqueda"] },
+        { "titulo": "No encuentras el producto, Caza Productos lo consigue por ti", "archivo": "transcriptions/dropi-youtube-2/34_2026-02-16_No encuentras el producto, Caza Productos lo consigue por ti.txt", "fecha": "2026-02-16", "tags": ["caza productos", "dropi", "busqueda"] },
+        { "titulo": "Caza Productos consigue productos difíciles en Dropi", "archivo": "transcriptions/dropi-youtube-2/40_2026-03-17_Caza Productos consigue productos difíciles en Dropi.txt", "fecha": "2026-03-17", "tags": ["caza productos", "dificiles", "dropi"] },
+        { "titulo": "Nueva carga masiva en Dropi - catálogo completo en minutos", "archivo": "transcriptions/dropi-youtube-2/38_2026-03-08_Nueva carga masiva en Dropi sube tu catálogo completo en minutos.txt", "fecha": "2026-03-08", "tags": ["carga masiva", "catalogo", "dropi"] }
+      ]
+    },
+    "dropi_pagos_seguridad": {
+      "label": "Dropi — Pagos, Wallet y Seguridad",
+      "descripcion": "Dropi Card, recargas Multicountry, wallet, 2FA y seguridad de cuenta.",
+      "manuales_notion": [],
+      "transcripciones": [
+        { "titulo": "Ten el control de tu Dropi Card - Aprende a poner límites", "archivo": "transcriptions/dropi-youtube-2/02_2025-06-24_Ten el control de tu Dropi Card ¡Aprende a poner límites!.txt", "fecha": "2025-06-24", "tags": ["dropi card", "limites", "pagos", "control"] },
+        { "titulo": "La nueva función de Dropi Card para proteger tus finanzas", "archivo": "transcriptions/dropi-youtube-2/17_2025-08-24_La nueva función de Dropi Card para proteger tus finanzas.txt", "fecha": "2025-08-24", "tags": ["dropi card", "finanzas", "proteger", "pagos"] },
+        { "titulo": "Cómo hacer recargas manuales Multicountry en Dropi", "archivo": "transcriptions/dropi-youtube-2/12_2025-08-20_Cómo hacer recargas manuales Multicountry en Dropi _ Guía paso a paso.txt", "fecha": "2025-08-20", "tags": ["recargas", "multicountry", "dropi", "wallet"] },
+        { "titulo": "Nueva actualización en Dropi: pagos multicountry más fáciles y rápidos", "archivo": "transcriptions/dropi-youtube-2/13_2025-08-22_Nueva actualización en Dropi_ pagos multicountry más fáciles y rápidos.txt", "fecha": "2025-08-22", "tags": ["pagos", "multicountry", "dropi", "actualizacion"] },
+        { "titulo": "BLINDA TU CUENTA CON 2FA - Tutorial Completo (Dic/2025)", "archivo": "transcriptions/dropi-youtube-2/27_2025-12-03_BLINDA TU CUENTA CON 2FA_ Tutorial Completo para Activar la Nueva Seguridad de D.txt", "fecha": "2025-12-03", "tags": ["2fa", "seguridad", "dropi", "autenticacion"] },
+        { "titulo": "Protege tu cuenta: activar doble factor en Dropi", "archivo": "transcriptions/dropi-youtube-2/52_2026-06-04_Protege tu cuenta_ Como activar el doble factor de autenticación en Dropi.txt", "fecha": "2026-06-04", "tags": ["2fa", "seguridad", "dropi", "doble factor"] },
+        { "titulo": "BLINDA TU CUENTA CON 2FA (Jun/2026)", "archivo": "transcriptions/dropi-youtube-2/53_2026-06-01_BLINDA TU CUENTA CON 2FA_ Tutorial Completo para Activar la Nueva Seguridad de D.txt", "fecha": "2026-06-01", "tags": ["2fa", "seguridad", "dropi", "autenticacion", "jun 2026"] }
+      ]
+    },
+    "dropi_metricas_integraciones": {
+      "label": "Dropi — Métricas e Integraciones",
+      "descripcion": "ROAX, motivos de cancelación, métricas de desempeño, integración Dropi Academy, Confío y otras herramientas.",
+      "manuales_notion": [],
+      "transcripciones": [
+        { "titulo": "Nueva función en Dropi: motivos de cancelación", "archivo": "transcriptions/dropi-youtube-2/11_2025-08-17_Nueva función en Dropi_ conoce los motivos de cancelación y mejora tus ventas.txt", "fecha": "2025-08-17", "tags": ["cancelacion", "motivos", "dropi", "metricas"] },
+        { "titulo": "Tutorial Integración Dropi Academy", "archivo": "transcriptions/dropi-youtube-2/22_2025-11-14_Tutorial Integración Dropi Academy.txt", "fecha": "2025-11-14", "tags": ["dropi academy", "integracion", "tutorial"] },
+        { "titulo": "Nueva herramienta de métricas en Dropi", "archivo": "transcriptions/dropi-youtube-2/24_2025-12-02_Nueva herramienta de métricas en Dropi descubre lo que está por llegar.txt", "fecha": "2025-12-02", "tags": ["metricas", "herramienta", "dropi"] },
+        { "titulo": "ROAX x Dropi: Meta Ads y Logística en tu Ecommerce", "archivo": "transcriptions/dropi-youtube-2/28_2025-12-03_ROAX x Dropi_ ¡El Copiloto de Rentabilidad que Une Meta Ads y Logística en tu Ec.txt", "fecha": "2025-12-03", "tags": ["roax", "meta ads", "logistica", "dropi"] },
+        { "titulo": "Cómo unificar tus datos de Meta y Dropi con Roax", "archivo": "transcriptions/dropi-youtube-2/29_2025-12-18_Cómo unificar tus datos de Meta y Dropi con Roax.txt", "fecha": "2025-12-18", "tags": ["roax", "meta", "dropi", "datos"] },
+        { "titulo": "Cómo integrar Dropi con Confío paso a paso", "archivo": "transcriptions/dropi-youtube-2/35_2026-02-17_Cómo integrar Dropi con Confío paso a paso para automatizar tu Ecommerce.txt", "fecha": "2026-02-17", "tags": ["confio", "dropi", "integracion", "automatizacion"] },
+        { "titulo": "Domina tus Métricas - Informe de Testeo en ROAX", "archivo": "transcriptions/dropi-youtube-2/42_2026-04-08_Domina tus Métricas_ Cómo usar el Informe de Testeo en ROAX para escalar tu Ecom.txt", "fecha": "2026-04-08", "tags": ["roax", "metricas", "informe testeo", "escalar"] }
+      ]
+    },
+    "dropi_cas_logistica": {
+      "label": "Dropi — CAS, Logística y Novedad",
+      "descripcion": "Gestión de novedades logísticas, CAS (Casos de Atención al Shipment), Ecuador, Panamá, Guatemala.",
+      "manuales_notion": [],
+      "transcripciones": [
+        { "titulo": "Nuevo control en el CAS de Dropi: edita o elimina mensajes", "archivo": "transcriptions/dropi-youtube-2/04_2025-07-09_Nuevo control en el CAS de Dropi_ edita o elimina mensajes para mejorar la atenc.txt", "fecha": "2025-07-09", "tags": ["cas", "mensajes", "editar", "dropi"] },
+        { "titulo": "Cónoce el CAS: Gestionar novedades en Ecuador, Panamá y Guatemala", "archivo": "transcriptions/dropi-youtube-2/36_2026-02-19_Cónoce el CAS_ Cómo gestionar tus novedades logísticas en Ecuador, Panamá y Guat.txt", "fecha": "2026-02-19", "tags": ["cas", "logistica", "ecuador", "panama", "guatemala", "dropi"] },
+        { "titulo": "Contacto Directo con Proveedores - nuevo CAS para Dropshippers", "archivo": "transcriptions/dropi-youtube-2/43_2026-04-09_Contacto Directo con Proveedores_ Cómo usar el nuevo CAS para Dropshippers en Dr.txt", "fecha": "2026-04-09", "tags": ["cas", "proveedores", "dropshippers", "dropi"] },
+        { "titulo": "Gestión Pro para Proveedores - Bandeja de Casos", "archivo": "transcriptions/dropi-youtube-2/44_2026-04-10_Gestión Pro para Proveedores_ Cómo usar la nueva Bandeja de Casos en Dropi 📦💬.txt", "fecha": "2026-04-10", "tags": ["bandeja casos", "proveedores", "dropi"] }
+      ]
+    },
+    "automatizaciones_chatea": {
+      "label": "Automatizaciones / Chatea",
+      "descripcion": "Chatcenter tradicional (Chatea) y Chatea Pro con IA para automatizar respuestas y ventas.",
+      "manuales_notion": [
+        { "titulo": "Automatizaciones Chatea Tradicional (Chatcenter)", "url": "https://manualesconfiguraciones.notion.site/Automatizaciones-Chatea-Tradicional-Chatcenter-27ec0fbc9dbd80ee9aa9c38d99d66210?pvs=25", "tags": ["chatea", "chatcenter", "automatizaciones", "whatsapp", "bot"] },
+        { "titulo": "Automatización con IA: Chatea Pro", "url": "https://manualesconfiguraciones.notion.site/Automatizaci-n-con-IA-Chatea-Pro-27ec0fbc9dbd804e82fccceaf2508833?pvs=25", "tags": ["chatea pro", "ia", "automatizacion", "whatsapp", "chatbot"] },
+        { "titulo": "Errores comunes al configurar Chatea Pro", "url": "https://manualesconfiguraciones.notion.site/Errores-comunes-al-configurar-Chatea-Pro-27ec0fbc9dbd8054ab69cefadaaa68c8?pvs=25", "tags": ["chatea pro", "errores", "configurar"] }
+      ],
+      "transcripciones": [
+        { "titulo": "Automatiza tu marca con Dropi", "archivo": "transcriptions/dropi-youtube/19_Automatiza tu marca con Dropi.txt", "tags": ["automatizacion", "marca", "dropi"] }
+      ]
+    },
+    "creativos": {
+      "label": "Creativos",
+      "descripcion": "Creación de GIFs y optimización de creativos para anuncios.",
+      "manuales_notion": [
+        { "titulo": "Creación de GIFS", "url": "https://manualesconfiguraciones.notion.site/Creaci-n-de-GIFS-263c0fbc9dbd81a5aef6d6912e78111b?pvs=25", "tags": ["gif", "creativos", "video", "animacion"] },
+        { "titulo": "Optimización de creativos para tu Landing page en Shopify", "url": "https://manualesconfiguraciones.notion.site/Optimizaci-n-de-creativos-para-tu-Landing-page-en-Shopify-263c0fbc9dbd811bb2fad18b42459247?pvs=25", "tags": ["creativos", "landing page", "optimizacion", "shopify"] }
+      ],
+      "transcripciones": [
+        { "titulo": "¿Cómo subir tus vídeos a la Dropi App?", "archivo": "transcriptions/dropi-youtube/14_¿Cómo subir tus vídeos a la Dropi App_.txt", "tags": ["videos", "dropi app", "creativos", "subir"] }
+      ]
+    },
+    "organizacion_negocio": {
+      "label": "Organización del Negocio",
+      "descripcion": "Guías de organización operativa para negocios unipersonales o en equipo.",
+      "manuales_notion": [
+        { "titulo": "Guía de Organización del Negocio cuando son 2 personas o más", "url": "https://manualesconfiguraciones.notion.site/Gu-a-de-Organizaci-n-del-Negocio-cuando-son-2-personas-o-m-s-281c0fbc9dbd80388930f8b5da9430c3?pvs=25", "tags": ["organizacion", "equipo", "negocio", "2 personas"] },
+        { "titulo": "Guía de Organización para Negocios Unipersonales", "url": "https://manualesconfiguraciones.notion.site/Gu-a-de-Organizaci-n-para-Negocios-Unipersonales-281c0fbc9dbd8067b8d3f5257a34f5f8?pvs=25", "tags": ["organizacion", "unipersonal", "negocio", "solo"] }
+      ],
+      "transcripciones": [
+        { "titulo": "Cómo llevar tu Ecommerce al siguiente nivel y convertirte en proveedor premium", "archivo": "transcriptions/dropi-youtube-2/26_2025-12-06_Cómo llevar tu Ecommerce al siguiente nivel y convertirte en proveedor premium.txt", "fecha": "2025-12-06", "tags": ["ecommerce", "proveedor premium", "crecer", "dropi"] },
+        { "titulo": "Packaging con Proveedor Master Sales", "archivo": "transcriptions/dropi-youtube/17_Packaging con Proveedor Master Sales.txt", "tags": ["packaging", "proveedor", "master sales", "dropi"] },
+        { "titulo": "Conoce a nuestro proveedor premium FITOVIT", "archivo": "transcriptions/dropi-youtube/18_Conoce a nuestro proveedor premium FITOVIT.txt", "tags": ["proveedor premium", "fitovit", "dropi"] }
+      ]
+    },
+    "recursos_induccion": {
+      "label": "Inducción y Mentalidad",
+      "descripcion": "Recursos de bienvenida, búsqueda/selección/desarrollo de productos y sesión de mentalidad.",
+      "manuales_notion": [
+        { "titulo": "Recursos de Inducción a la Etapa de Búsqueda, Selección y Desarrollo de Productos", "url": "https://manualesconfiguraciones.notion.site/Recursos-de-Inducci-n-a-la-Etapa-de-B-squeda-Selecci-n-y-Desarrollo-de-Productos-294c0fbc9dbd80db9211dd464895fd66?pvs=25", "tags": ["induccion", "productos", "busqueda", "seleccion", "desarrollo"] },
+        { "titulo": "GUÍA PARA LOS ESTUDIANTES – Sesión de Mentalidad", "url": "https://manualesconfiguraciones.notion.site/GU-A-PARA-LOS-ESTUDIANTES-Sesi-n-de-Mentalidad-C-mo-ajustar-tus-expectativas-ordenar-tu-actitud--2c6c0fbc9dbd8040b62be9254ba2c128?pvs=25", "tags": ["mentalidad", "expectativas", "actitud", "estudiantes", "guia"] }
+      ],
+      "transcripciones": []
+    }
+  }
+}

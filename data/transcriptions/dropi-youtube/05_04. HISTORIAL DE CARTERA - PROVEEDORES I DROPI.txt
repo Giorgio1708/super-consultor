@@ -1,0 +1,4 @@
+# 04. HISTORIAL DE CARTERA - PROVEEDORES I DROPI
+URL: https://www.youtube.com/watch?v=e9v0yEjMNMQ
+
+ahora echemos un vistazo a historial de cartera continuamos con el panel historial de cartera en el cual podemos visualizar todos los movimientos que se han presentado en la wallet tanto de entrada como salida de dinero también nos podemos apoyar en el filtro por conceptos específicos como cambio de estado ganancia de nueva orden devoluciones etcétera También podemos filtrar por fechas específicas las cuales deseamos Buscar movimientos en la wallet Esperamos que haya sido de gran ayuda este tutorial sigue viendo nuestro próximo video
